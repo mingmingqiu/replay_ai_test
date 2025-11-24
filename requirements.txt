@@ -1,0 +1,9 @@
+openai>=1.12.0
+python-dotenv
+requests
+beautifulsoup4
+nltk
+newspaper3k
+apscheduler
+gradio
+tqdm
