@@ -7,14 +7,14 @@ This project implements an autonomous system that:
 
 ---
 
-## ⚠️ Important
+## Important
 Before running the project, create a `.env` file in the project root:
 ```ini
 OPENAI_API_KEY=your_api_key_here
 ```
 
 
-## 🚀 Features
+## Features
 
 ### ✓ Automated Data Collection
 - Scrapes BBC Technology & GOV.UK News
@@ -40,7 +40,7 @@ OPENAI_API_KEY=your_api_key_here
 
 ---
 
-## 🧩 Project Structure
+## Project Structure
 ```arduino
 project/
 ├─ src/
@@ -62,7 +62,7 @@ project/
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 pip install -r requirements.txt
@@ -73,7 +73,7 @@ or
 python -m pip install -r requirements.txt
 ```
 
-## ▶️ Execution
+## Execution
 **1. Start hourly data collection + report generation**
 ```bash
 python src/run.py
